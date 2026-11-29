@@ -1,37 +1,16 @@
-# Jeerawat Keawsawat
-
-**Full-Stack Developer** · 10+ years · 25+ production projects · Web, Flutter, and enterprise systems · Private corporate training in Next.js and .NET Core
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Jeerawat+Keawsawat&fontSize=42&fontColor=F7F4EE&fontAlignY=40&desc=Full-Stack+Developer&descSize=20&descAlignY=65&color=0%3A0B1F33%2C100%3A1A4A7A&animation=fadeIn" alt="Jeerawat Keawsawat, Full-Stack Developer" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=0B1F33&center=true&vCenter=true&multiline=false&width=620&height=40&lines=Full-Stack+Developer%3B10%2B+Years+Experience%3B25%2B+Production+Projects%3BNestJS+%C2%B7+Next.js+%C2%B7+Angular%3BWeb+%C2%B7+Mobile+%C2%B7+Enterprise+Systems" alt="Typing lines: Full-Stack Developer, 10+ Years Experience, 25+ Production Projects, NestJS · Next.js · Angular, Web · Mobile · Enterprise Systems" />
+</div>
 
 I am a full-stack developer with 10+ years of experience and 25+ production projects. I help businesses get systems of their own: web apps, Flutter mobile apps, and enterprise software such as ERP, POS, TMS, and field-work platforms. I focus on clear permissions, audit logs, input validation, and a handover the client's team can actually run.
 
 ## Tech stack
 
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-**Mobile**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Database**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nestjs,nextjs,angular,ts,mongodb,postgres,prisma,redis,flutter,dotnet,docker,tailwind" alt="NestJS, Next.js, Angular, TypeScript, MongoDB, PostgreSQL, Prisma, Redis, Flutter, .NET, Docker, and Tailwind CSS" />
+</div>
 
 ## What I do
 
@@ -47,7 +26,9 @@ These are public-facing product names and sample screens. Client legal names are
 
 ### K-ERP — ERP for food processing and distribution
 
-<img src="assets/k-erp-cover.png" alt="K-ERP cover: sales orders, production, cold storage, and loading queue with proof of delivery. Sample data only." width="800" />
+<p align="center">
+  <img src="assets/k-erp-cover.png" alt="K-ERP cover: sales orders, production, cold storage, and loading queue with proof of delivery. Sample data only." width="800" />
+</p>
 
 One system from sales orders through delivery: published pricing and FEFO stock reservation, production planning and job yield against the formula, warehouse views for work-in-progress and frozen or cold rooms, a loading queue with scan-pick, and driver trips with proof of delivery. Menus follow each role, with an approval inbox and an audit trail of who did what. Reports can be exported to Excel.
 
@@ -58,7 +39,9 @@ The cover and related listing images use sample data only, labeled as such. The 
 
 ### KMediCare — dental clinic operations
 
-<img src="assets/kmedicare-cover.png" alt="KMediCare cover: FDI dental chart, chair schedule, recall reminders, and multi-branch view. Mock screens only." width="800" />
+<p align="center">
+  <img src="assets/kmedicare-cover.png" alt="KMediCare cover: FDI dental chart, chair schedule, recall reminders, and multi-branch view. Mock screens only." width="800" />
+</p>
 
 A clinic system designed for daily dental work, from reception through the chair: an FDI dental chart, chair scheduling that prevents double-booking, recall reminders through LINE, and a multi-branch view for the owner. Access is limited by role, with consent handling and a record of who opened what.
 
@@ -69,7 +52,9 @@ The dental module should be treated as still in development. Screenshots are moc
 
 ### K-POS — retail point of sale, including a scan-first mobile layout
 
-<img src="assets/k-pos-scan-cart.png" alt="K-POS mobile mockup: live camera scan, cart, member discount, and a large pay button. Sample prices only." width="360" />
+<p align="center">
+  <img src="assets/k-pos-scan-cart.png" alt="K-POS mobile mockup: live camera scan, cart, member discount, and a large pay button. Sample prices only." width="360" />
+</p>
 
 A retail POS with barcode scanning, cart and member pricing, payments including cash and PromptPay QR, an offline sales queue, and role-based permissions. The current desktop and tablet layout stays as it is. A separate mobile portrait layout keeps the cart visible and the pay button within reach, so staff can scan continuously on a phone.
 
@@ -80,7 +65,9 @@ Figures in the mockup are sample amounts, not a real shop's prices.
 
 ### ProdPos — Flutter app for in-store barcode checks
 
-<img src="assets/prodpos-icon.png" alt="ProdPos app icon" width="128" />
+<p align="center">
+  <img src="assets/prodpos-icon.png" alt="ProdPos app icon" width="128" />
+</p>
 
 A Flutter app (Android, iOS, and web) for shop-floor barcode checks: staff pick a shop, sync a product catalog, scan continuously, and separate items found in the catalog from items that are not, with a photo for missing items. The current plan uses a mock API, not a live ERP connection.
 
@@ -98,7 +85,9 @@ The first design step is a single status set, clear rules for who can change wha
 
 ## How I work
 
-<img src="assets/how-i-work-permissions.png" alt="Card: a beautiful system is not enough. Three questions before a project starts: who can do what, what must be logged, and how the client team will run it after go-live." width="360" />
+<p align="center">
+  <img src="assets/how-i-work-permissions.png" alt="Card: a beautiful system is not enough. Three questions before a project starts: who can do what, what must be logged, and how the client team will run it after go-live." width="360" />
+</p>
 
 Before a project starts, I ask three questions: who can do what, what must be logged if there is a dispute later, and how the client's team will operate the system after go-live. A polished interface is not enough if those answers are missing.
 
@@ -123,4 +112,12 @@ If you are an owner, an IT lead, or a team lead planning a new system, an upgrad
 
 ## GitHub stats
 
-[![Jeerawat's GitHub stats](https://github-readme-stats.vercel.app/api?username=jeerawatke&show_icons=true&hide_border=true&theme=transparent)](https://github.com/jeerawatke)
+<p align="center">
+  <a href="https://github.com/jeerawatke">
+    <img src="https://github-readme-stats.vercel.app/api?username=jeerawatke&show_icons=true&hide_border=true&theme=transparent" alt="Jeerawat's GitHub stats" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0%3A0B1F33%2C100%3A1A4A7A&animation=fadeIn" alt="" width="100%" />
+</div>
